@@ -1,5 +1,42 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
-    background: white;
+body {
+  background: green;
+}
+
+.card {
+  width: 400px;
+  height: 600px;
+  background: white;
+  border: 2px solid black;
+  border-radius: 10px;
+  justify-content: center;
+  margin: auto;
+  margin-top: 50px;
+}
+
+#paloNumero {
+  font-size: 150px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: center;
+}
+
+#palosArriba {
+  font-size: 150px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: red;
+}
+
+#palosAbajo {
+  font-size: 150px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: red;
+  text-align: left;
+  transform: rotate(180deg);
+}
+
+.button{
+  font-size: 50px;
+  font-family: 'Times New Roman', Times, serif;
+
 }
